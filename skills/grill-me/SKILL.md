@@ -1,9 +1,9 @@
 ---
-name: grilling
-description: Grill the user in a live interview to stress-test a plan, decision, or idea and reach a shared understanding.
+name: grill-me
+description: Run a live interview when the user asks to be grilled or wants to stress-test a plan, decision, or idea through questions.
 ---
 
-# Grilling
+# Grill me
 
 Run a live interview. Establish what the user wants to settle, then identify the decisions that could change the outcome and which ones depend on earlier answers.
 
