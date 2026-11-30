@@ -21,6 +21,8 @@ Look for concrete failures, near misses, recurring friction, and practices worth
 
 ## Recommend and confirm
 
+When the evidence suggests a reusable improvement, load `kaizen` to judge its size and what feedback would show it helped.
+
 Rank findings by their likely impact. For each, give the evidence, the smallest useful change, where it belongs, and what to look for in a future session to tell whether it helped. Prefer a small correction a similar session can validate over a sweeping rule prompted by one incident. Put the change in the narrowest durable place that reaches the people or agents who need it: an existing check, the relevant workflow or reference, or review guidance for a judgment call. Use broad standing instructions only for lessons that apply broadly.
 
 If the evidence doesn't support a reusable improvement, say so. Otherwise, present the recommendations and ask which, if any, the user wants applied. Apply only the approved changes. Load `writing-for-agents` before drafting or editing agent-facing guidance.
