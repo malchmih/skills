@@ -24,7 +24,7 @@ If the change touches human-facing docs or changes behavior they describe, load 
 
 Use the diff to locate changes, then read the callers, tests, and surrounding code needed to check the impact. Account for the in-scope changes across these checks:
 
-- **Correctness:** Look for bugs and regressions introduced by the change. Trace a plausible input, state, or caller that exposes the failure. Check affected documentation claims against the resulting behavior and flag guidance that would mislead a reader. Flag maintainability concerns when you can show a material cost to understanding, testing, or changing the code; distinguish that judgment from a documented rule.
+- **Correctness:** Look for bugs and regressions introduced by the change. Trace a plausible input, state, or caller that exposes the failure. Check affected documentation claims against the resulting behavior and flag guidance that would mislead a reader. When reviewing code changes, load `code-readability` to assess maintainability. Flag concerns when you can show a material cost to understanding, testing, or changing the code; distinguish that judgment from a documented rule.
 - **Standards:** Check the change against applicable repository rules. Cite the rule and show how the change departs from it.
 - **Spec:** Check for missing, partial, or incorrect implementation and behavior outside the agreed scope. Cite the relevant requirement and show how observed behavior differs. For a missing change, point to the interface or code path where the requirement should be satisfied.
 

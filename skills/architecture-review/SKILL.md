@@ -16,7 +16,7 @@ Run this workflow when the user explicitly invokes `architecture-review`. Find s
 
 ## Evaluate candidates
 
-For each candidate, identify the specific friction, a structural change that could relieve it, and the trade-offs. Use the checks that fit the case:
+When evaluating structural candidates, load `code-readability` to assess what the proposal makes easier to follow and what dependencies it changes. For each candidate, identify the specific friction, a structural change that could relieve it, and the trade-offs. Use the checks that fit the case:
 
 - **Caller contract:** What must callers know about setup, ordering, errors, or side effects? Would this change make that contract easier to use correctly?
 - **Deletion test:** If an abstraction looks unnecessary, where would its work go if it disappeared? Keep the responsibility visible in the comparison. A thin module can earn its place by enforcing a rule or isolating a dependency.

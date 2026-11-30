@@ -18,7 +18,7 @@ Use test-first when a check can give meaningful feedback on the change. If a red
 
 1. **Red:** Write one test or a small batch of related tests. Run them before changing the implementation and verify that each fails for the expected reason. Fix unrelated setup failures first; if a test already passes, check whether it exercises the behavior you intend to change.
 2. **Green:** Make the smallest coherent change that implements the tested behavior. Rerun the tests and verify they pass. Use what you learn to choose the next behavior to test.
-3. **Refactor:** When a cleanup makes the code or tests clearer, do it with green tests and rerun the relevant checks. Once the intended behavior is in place, run any broader checks needed to verify the change.
+3. **Refactor:** When cleanup is warranted, load `code-readability` to assess the proposed refactor. Refactor with green tests and rerun the relevant checks. Once the intended behavior is in place, run any broader checks needed to verify the change.
 
 ## Decide what to keep
 
