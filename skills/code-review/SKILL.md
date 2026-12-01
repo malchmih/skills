@@ -28,7 +28,7 @@ Use the diff to locate changes, then read the callers, tests, and surrounding co
 - **Standards:** Check the change against applicable repository rules. Cite the rule and show how the change departs from it.
 - **Spec:** Check for missing, partial, or incorrect implementation and behavior outside the agreed scope. Cite the relevant requirement and show how observed behavior differs. For a missing change, point to the interface or code path where the requirement should be satisfied.
 
-When delegation is authorized and available, run one fresh reviewer per applicable check in parallel. Give each the comparison, its check, the relevant sources, and the evidence expected for each finding. Tell each reviewer to perform the check directly, without invoking this workflow or spawning other agents. Otherwise, perform the applicable checks directly.
+Invoking this skill authorizes delegation, subject to the user's and repo's instructions. Run one fresh subagent per applicable check in parallel. Give each the comparison, its check, the relevant sources, and the evidence expected for each finding. Tell each reviewer to perform the check directly, without editing files, invoking this workflow, or spawning other agents. If a subagent cannot run or complete its check, perform that check directly and disclose which checks did not receive independent review.
 
 Verify each candidate against the actual changes and cited sources before reporting it. Use focused tests or checks when they can clarify a claim. Retain findings attributable to the reviewed change; separate unresolved questions and verification gaps from findings.
 
