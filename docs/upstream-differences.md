@@ -1,0 +1,9 @@
+# What’s different from Matt Pocock’s skills
+
+If you’ve used Matt Pocock’s skills, here are the main changes to expect in this library. The comparison uses the [pinned upstream baseline](upstream.md).
+
+- **One interview entry point.** Use [`grill-me`](../skills/grill-me/README.md) for both code and non-code decisions. It brings in [`domain-modeling`](../skills/domain-modeling/README.md) when terminology matters; [`adr`](../skills/adr/README.md) handles architecture decision records separately.
+- **Less setup, more explicit handoffs.** [`setup-skills`](../skills/setup-skills/README.md) runs when tracker settings are needed. [`to-tickets`](../skills/to-tickets/README.md) asks for approval before publishing and identifies work that needs a human. [`implement`](../skills/implement/README.md) also accepts direct requests; there’s no separate `implement-spec` workflow for dispatching a whole spec to subagents.
+- **Reviews work directly in the conversation.** [`architecture-review`](../skills/architecture-review/README.md) replaces `improve-codebase-architecture` with ranked findings and an optional HTML report. [`code-review`](../skills/code-review/README.md) adds an explicit correctness check alongside standards and spec compliance, and can run without subagents.
+- **Live help replaces the generated wizard.** [`guided-walkthrough`](../skills/guided-walkthrough/README.md) works through setup or migrations with you in chat, adapting to what you see and handling steps the agent can do itself.
+- **Shared guidance for everyday changes.** [`code-readability`](../skills/code-readability/README.md), [`documentation`](../skills/documentation/README.md), and [`kaizen`](../skills/kaizen/README.md) provide reusable guidance on keeping code simple, keeping docs useful, and deciding when a small improvement belongs in the current change.

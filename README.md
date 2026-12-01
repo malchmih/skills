@@ -30,4 +30,4 @@ npx skills update -g tdd
 - [`architecture-review`](skills/architecture-review/README.md) — find and rank structural improvements in a codebase.
 - [`guided-walkthrough`](skills/guided-walkthrough/README.md) — work through a setup, migration, or other procedure that needs your participation.
 
-[Browse all skills](skills/) · [Upstream sources and baselines](docs/upstream.md)
+[Browse all skills](skills/) · [What’s different from Matt Pocock’s skills](docs/upstream-differences.md)
