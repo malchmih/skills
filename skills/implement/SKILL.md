@@ -1,6 +1,6 @@
 ---
 name: implement
-description: Implement a direct request, spec, or ticket from requirements through verification and a commit.
+description: Implement a direct request, spec, or ticket through verification, commit, and code review.
 disable-model-invocation: true
 ---
 
@@ -20,10 +20,15 @@ Run when explicitly invoked. Proceed autonomously on clear work, including in un
 2. When implementation exposes concrete friction, load `kaizen` to decide whether to address it within the task or flag it for follow-up.
 3. If the change touches human-facing docs or changes behavior they describe, load `documentation` and check for affected claims before final verification.
 4. Run focused checks as the work progresses. Before wrapping up, cover the acceptance criteria with observable evidence and run the checks required by the repo or justified by the change's impact. Record failures and required checks you could not run.
-5. Read the final task diff, including new files, against the agreed scope and check for accidental changes. Run `code-review` on the task changes by default; skip it only when optional and unlikely to add meaningful confidence. If the skill is unavailable, check the change for regressions, repo standards, and spec compliance directly. Fix verified in-scope findings, rerun affected checks, and report findings that remain.
 
-## Commit and hand off
+## Commit and review
 
-Commit the verified work on the current branch by default, subject to the user's and repo's instructions. Inspect what will go into the commit and include only task changes. Preserve unrelated edits, including staged changes. If you cannot separate them confidently, leave the commit pending and explain why. Push, open a PR, or change tracker status only when requested or required by the repo workflow.
+1. Read the final task diff, including new files, against the agreed scope and check for accidental changes. Commit the verified work on the current branch by default, subject to the user's and repo's instructions. Inspect what will go into the commit and include only task changes. Preserve unrelated edits, including staged changes. If you cannot separate them confidently, leave the commit pending and explain why.
+2. Run `code-review` on every non-empty task diff unless the user or repo explicitly exempts it. If you committed the task diff in step 1, use that exact commit against its parent. Otherwise, use the task-scoped working-tree diff, including relevant untracked files. Give reviewers the agreed requirements, including those from a direct request.
 
-Report what changed, the verification and review outcomes, the commit hash if created, and any material assumptions or remaining blockers. If only part of the task is done, state what remains and what would unblock it.
+   Invoking `implement` authorizes the parallel review subagents in `code-review`. If the skill cannot be loaded, apply its review process directly: delegate the applicable correctness, standards, and spec checks to fresh parallel subagents, or do the checks yourself if subagents cannot run and disclose that the review was not independent.
+3. Fix verified in-scope findings. Check the fix diff against those findings and rerun affected checks. If you made a task commit in step 1, record verified review fixes in a separate follow-up commit under the same scoping rules. Report any findings that remain.
+
+## Hand off
+
+Push, open a PR, or change tracker status only when requested or required by the repo workflow. Report what changed, the verification and review outcomes (including any exemption or fallback), commit hashes if created, and any material assumptions or remaining blockers. If only part of the task is done, state what remains and what would unblock it.
