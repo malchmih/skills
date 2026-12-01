@@ -4,7 +4,7 @@ A personal library of skills for working with coding agents, from shaping an ide
 
 ## Install
 
-Use the [`skills` CLI](https://github.com/vercel-labs/skills) with Node.js 22.20.0 or newer.
+Use the [`skills` CLI](https://github.com/vercel-labs/skills).
 
 ```sh
 # List available skills without installing
@@ -16,10 +16,6 @@ npx skills add malchmih/skills -g -a opencode --skill tdd
 # Update that skill when you choose
 npx skills update -g tdd
 ```
-
-Replace `tdd` with the skill you want and `opencode` with the name of your [supported agent](https://github.com/vercel-labs/skills/blob/main/docs/agents.md#supported-agents). For a project-local install, omit `-g` from the install command and use `-p` instead of `-g` when updating.
-
-If you already installed a skill with the same name from another source, the new install replaces it in the chosen scope.
 
 ## Build something
 
