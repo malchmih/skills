@@ -1,7 +1,18 @@
 # skills
 
-## Upstream baseline
+A personal library of skills for working with coding agents, from shaping an idea to building and reviewing the change.
 
-This personal skills library is based on [Matt Pocock’s skills](https://github.com/mattpocock/skills). The starting point for the initial review was upstream `main` on November 30, 2026, at commit [`9d775f407fb793553675fbe2c12749c89263825d`](https://github.com/mattpocock/skills/commit/9d775f407fb793553675fbe2c12749c89263825d).
+## Build something
 
-[Compare the baseline with upstream `main`](https://github.com/mattpocock/skills/compare/9d775f407fb793553675fbe2c12749c89263825d...main) to see changes made since that snapshot.
+1. [`grill-me`](skills/grill-me/README.md) — stress-test the idea and settle decisions.
+2. [`to-spec`](skills/to-spec/README.md) — turn those decisions into a standalone spec.
+3. [`to-tickets`](skills/to-tickets/README.md) — split the spec into independently verifiable tickets.
+4. [`implement`](skills/implement/README.md) — build and verify a ticket or other clearly scoped change.
+
+## Other starting points
+
+- [`wayfinder`](skills/wayfinder/README.md) — work through decisions that span several sessions.
+- [`architecture-review`](skills/architecture-review/README.md) — find and rank structural improvements in a codebase.
+- [`guided-walkthrough`](skills/guided-walkthrough/README.md) — work through a setup, migration, or other procedure that needs your participation.
+
+[Browse all skills](skills/) · [Upstream sources and baselines](docs/upstream.md)
