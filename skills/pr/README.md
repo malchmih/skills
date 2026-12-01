@@ -1,5 +1,5 @@
 # pr
 
-Use this to draft or revise a pull request body. It explains what changed and why, shows the checks that ran, and calls out relevant merge or rollback consequences.
+Use this to draft or revise a pull request body. The default format uses a visual **Summary**, concrete **Evidence**, and a **Merge Danger** section that names reversibility and blast radius.
 
 [Skill instructions](SKILL.md)
