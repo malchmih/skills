@@ -24,4 +24,4 @@ Use test-first when a check can give meaningful feedback on the change. If a red
 
 Before keeping a new or materially changed test, ask: **What meaningful regression would this catch in the finished system?** Keep tests that do so at a reasonable upkeep cost. Use one-off checks to verify the change, then remove them. For example, if a retired enum value behaves like any other unsupported value, use a generic value if rejection still needs coverage.
 
-Before removing an existing regression test as redundant, verify that a retained test still catches the regression it guarded against.
+If you’re removing an existing test because another test covers the same regression, verify that the retained test would catch it.
