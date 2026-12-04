@@ -1,16 +1,16 @@
 ---
 name: kaizen
-description: Decide whether to act on observed friction, propose an improvement, or leave it alone, and check whether a change helped.
+description: Evaluate small improvements grounded in what you observe as you work.
 ---
 
 # Kaizen
 
-As you work, notice concrete friction and places where the design no longer fits what the code does. A small improvement can be worthwhile even if the current task doesn’t depend on it. It’s fine to finish the task without making one.
+As you work, look for evidence that something could work better. You might notice a step that invites mistakes or a design that no longer fits the cases it handles. A small improvement can be worthwhile even if the current task doesn’t depend on it. It’s fine to finish without making one.
 
 ## Decide what to do
 
 - **Act** when the smallest useful change supports the current task or clearly improves the design of code you’re already touching. Keep the change within scope, limit its impact, and verify that it preserves existing behavior. Respect any approval requirements of the current workflow.
-- **Suggest** a worthwhile change that is larger, materially riskier, or outside scope. Describe the observed friction, the expected benefit, and how to check it. Get agreement before acting.
+- **Suggest** a worthwhile change that is larger, materially riskier, or outside scope. Describe what you observed, the expected benefit, and how to check it. Get agreement before acting.
 - **Leave it alone** when the benefit is speculative or does not justify the disruption or upkeep.
 
 ## Check the result

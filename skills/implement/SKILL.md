@@ -16,8 +16,8 @@ Run when explicitly invoked. Proceed autonomously on clear work, including in un
 
 ## Implement and verify
 
-1. Before writing or changing code, load `code-readability`. Load `tdd` by default. Use test-first when it provides meaningful feedback and choose a more fitting check when it does not. If the harness cannot load `tdd`, apply that rule directly.
-2. When implementation exposes concrete friction, load `kaizen` to decide whether to address it within the task or flag it for follow-up.
+1. Before making implementation changes, load `kaizen`.
+2. Before writing or changing code, load `code-readability`. Load `tdd` by default. Use test-first when it provides meaningful feedback and choose a more fitting check when it does not. If the harness cannot load `tdd`, apply that rule directly.
 3. If the change touches human-facing docs or changes behavior they describe, load `documentation` and check for affected claims before final verification.
 4. Run focused checks as the work progresses. Before wrapping up, cover the acceptance criteria with observable evidence and run the checks required by the repo or justified by the change's impact. Record failures and required checks you could not run.
 
