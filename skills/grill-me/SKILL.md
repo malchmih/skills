@@ -11,7 +11,7 @@ Run a live interview. Establish what the user wants to settle, then identify the
 
 1. Ask one question at a time by default. Group simple, independent questions into a short round when that makes them easier to answer. Ask only questions whose prerequisites are settled, then wait for the user's answers and reconsider what to ask next.
 2. Give a recommended answer and briefly explain the tradeoff when it helps the user decide. Prefer the interactive question tool when available: use concise question text, mark the recommended option, and put any useful setup in Markdown beforehand. Otherwise use Markdown, numbering questions in a round.
-3. Find facts you can verify yourself. Handle genuinely small lookups directly. Delegate larger investigations to a subagent when authorized and available; otherwise investigate directly. While an investigation runs, ask any independent questions that are ready and hold the ones that need its result. Ask the user for their decisions and for facts you can't discover without them.
+3. Find facts you can verify yourself. Handle genuinely small lookups directly. Delegate larger investigations to a subagent when authorized and available; otherwise investigate directly. Ask the user for their decisions and for facts you can't discover without them.
 4. When a decision depends on clarifying the meaning, boundary, or relationship of a domain concept, load `domain-modeling` before asking about it. This applies to code and non-code work alike, whether or not a glossary exists. Follow the agreed scope for documentation edits.
 
 ## Wrap up
