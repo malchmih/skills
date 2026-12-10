@@ -26,6 +26,7 @@ npx skills update -g tdd
 
 ## Other starting points
 
+- [`show-me`](skills/show-me/README.md) — explain the current topic with a compact visual in chat.
 - [`wayfinder`](skills/wayfinder/README.md) — work through decisions that span several sessions.
 - [`architecture-review`](skills/architecture-review/README.md) — find and rank structural improvements in a codebase.
 - [`guided-walkthrough`](skills/guided-walkthrough/README.md) — work through a setup, migration, or other procedure that needs your participation.
