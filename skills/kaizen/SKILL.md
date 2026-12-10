@@ -9,8 +9,11 @@ As you work, look for evidence that something could work better. You might notic
 
 ## Decide what to do
 
-- **Act** when the smallest useful change supports the current task or clearly improves the design of code you’re already touching. Keep the change within scope, limit its impact, and verify that it preserves existing behavior. Respect any approval requirements of the current workflow.
-- **Suggest** a worthwhile change that is larger, materially riskier, or outside scope. Describe what you observed, the expected benefit, and how to check it. Get agreement before acting.
+Respect explicit scope limits and the current workflow’s approval requirements.
+
+- **Act** when the smallest useful change supports the current task or clearly improves the design of code you’re already touching. Keep these improvements within scope, limit their impact, and verify that they preserve existing behavior.
+- **Fix a verified software defect** you find during implementation, even if it’s independent of the task, when the expected behavior is clear, the fix is small and has bounded impact, and a focused check can verify it without materially delaying the task.
+- **Suggest** other worthwhile changes that need approval, such as larger or riskier fixes or improvements outside scope. Describe what you observed, the expected benefit, and how to check it. Get agreement before acting.
 - **Leave it alone** when the benefit is speculative or does not justify the disruption or upkeep.
 
 ## Check the result

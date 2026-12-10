@@ -16,18 +16,18 @@ Run when explicitly invoked. Proceed autonomously on clear work, including in un
 
 ## Implement and verify
 
-1. Before making implementation changes, load `kaizen`.
+1. Before making implementation changes, load `kaizen`. Use it to decide whether to fix defects you find along the way.
 2. Before writing or changing code, load `code-readability`. Load `tdd` by default. Use test-first when it provides meaningful feedback and choose a more fitting check when it does not. If the harness cannot load `tdd`, apply that rule directly.
 3. If the change touches human-facing docs or changes behavior they describe, load `documentation` and check for affected claims before final verification.
 4. Run focused checks as the work progresses. Before wrapping up, cover the acceptance criteria with observable evidence and run the checks required by the repo or justified by the change's impact. Record failures and required checks you could not run.
 
 ## Commit and review
 
-1. Read the final task diff, including new files, against the agreed scope and check for accidental changes. Commit the verified work on the current branch by default, subject to the user's and repo's instructions. Inspect what will go into the commit and include only task changes. Preserve unrelated edits, including staged changes. If you cannot separate them confidently, leave the commit pending and explain why.
-2. Run `code-review` on every non-empty task diff unless the user or repo explicitly exempts it. If you committed the task diff in step 1, use that exact commit against its parent. Otherwise, use the task-scoped working-tree diff, including relevant untracked files. Give reviewers the agreed requirements, including those from a direct request.
+1. Read the final diff, including new files, against the agreed scope and check for accidental changes. Verify any independent fixes against `kaizen`. Commit the verified work on the current branch by default, subject to the user's and repo's instructions. Inspect what will go into the commit and include only task changes and qualifying fixes. Preserve unrelated edits, including staged changes. If you cannot separate them confidently, leave the commit pending and explain why.
+2. Run `code-review` on every non-empty task diff unless the user or repo explicitly exempts it. Include any qualifying independent fixes in the review. If you committed the changes in step 1, review those commits against the starting revision. Otherwise, review the working-tree diff for the task and qualifying fixes, including relevant untracked files. Give reviewers the agreed requirements, including those from a direct request, and the expected behavior for any independent fixes.
 
    Invoking `implement` authorizes the parallel review subagents in `code-review`. If the skill cannot be loaded, apply its review process directly: delegate the applicable correctness, standards, and spec checks to fresh parallel subagents, or do the checks yourself if subagents cannot run and disclose that the review was not independent. For code changes, explicitly tell the correctness reviewer in its prompt to load and apply `code-readability`, or load and apply it yourself when doing the check directly.
-3. Fix verified in-scope findings. Check the fix diff against those findings and rerun affected checks. If you made a task commit in step 1, record verified review fixes in a separate follow-up commit under the same scoping rules. Report any findings that remain.
+3. Fix verified findings that are in scope or qualify under `kaizen`. Check the fix diff against those findings and rerun affected checks. If you made a task commit in step 1, record verified review fixes in a separate follow-up commit under the same scoping rules. Report any findings that remain.
 
 ## Hand off
 
